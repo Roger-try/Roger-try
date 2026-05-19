@@ -1,16 +1,55 @@
-## Hi there 👋
+# Rogério Filho
 
-<!--
-**Roger-try/Roger-try** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity student at ISCTE (BSc in Digital Technologies and Information Security), Lisboa.
+Focused on defensive security, threat detection and Security Operations Center (SOC) workflows.
+Currently building open-source security tools from scratch to develop a deep understanding of how enterprise-grade systems work internally,  going beyond tool usage into system design and implementation.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Current Projects
+
+**[SIEM Dashboard](https://github.com/Roger-try/siem-dashboard)** — Open-source Security Information and Event Management platform
+Built from scratch in Python/FastAPI. Includes a multi-source log ingestion pipeline, event normalization schema, YAML-configurable correlation rule engine with brute force and port scan detection, dynamic risk scoring (0–100), automated alerting system and REST API for security event querying and analysis.
+
+**Secure Cloud Storage System** — End-to-end encrypted file storage platform
+Client-side AES-GCM encryption with RSA-4096 key pair generation. RESTful API with JWT authentication, PostgreSQL for metadata persistence and MinIO for distributed object storage. Containerized with Docker Compose.
+
+**Enterprise Network Design** — Multi-site corporate network simulation (Cisco Packet Tracer)
+Designed and implemented network infrastructure for 400+ devices across 5 locations with VLAN segmentation, centralized DHCP, inter-VLAN routing and wireless access. Protocol analysis across OSI layers (ARP, DHCP, DNS, HTTP).
+
+---
+
+## Technical Skills
+
+**Defensive Security**
+`SIEM` `Log Analysis` `Threat Detection` `Incident Response` `Blue Team` `SOC Operations` `IDS/IPS` `IOC Analysis`
+
+**Development**
+`Python` `FastAPI` `SQLAlchemy` `REST APIs` `Docker` `Git/GitHub` `JavaScript` `C` `PostgreSQL` `SQLite`
+
+**Networking & Systems**
+`TCP/IP` `VLAN` `DNS` `DHCP` `Linux` `Windows` `Wireshark` `Cisco Packet Tracer`
+
+---
+
+## Academic Background
+
+**BSc in Digital Technologies and Information Security**
+ISCTE — Instituto Universitário de Lisboa | 2024 – Present
+
+Relevant coursework: Network Security, Computer Networks, Programming, Information Systems Security
+
+---
+
+## Certifications
+
+Claude 101 — Anthropic (2026)
+AI Fluency: Framework & Foundations — Anthropic (2026)
+Planned: BTL1 (Blue Team Labs Level 1) 
+
+---
+
+## Contact
+
+- LinkedIn: [RogerioeaFilho](https://linkedin.com/in/RogerioeaFilho)
+- Email: reaffilho@gmail.com
+- Location: Lisboa, Portugal
